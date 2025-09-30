@@ -1,0 +1,53 @@
+[
+{
+"id": 1,
+"name": "Lakeside City",
+"slug": "lakeside-city",
+"region": "North",
+"population": 120000,
+"area": 85,
+"description": "A beautiful lakeside city with parks and promenades.",
+"attractions": [
+{ "id": "a1", "name": "Promenade Park", "desc": "Scenic walk by the lake." },
+{ "id": "a2", "name": "Lakeside Museum", "desc": "Local history exhibits." }
+]
+},
+{
+"id": 2,
+"name": "Mountainview",
+"slug": "mountainview",
+"region": "East",
+"population": 75000,
+"area": 120,
+"description": "Town nestled at the foothills with hiking trails.",
+"attractions": [
+{ "id": "b1", "name": "Eagle Peak Trail", "desc": "Difficult hike with great views." },
+{ "id": "b2", "name": "Cloud Cafe", "desc": "Cozy spot for local coffee." }
+]
+},
+{
+"id": 3,
+"name": "Coastline Bay",
+"slug": "coastline-bay",
+"region": "South",
+"population": 200000,
+"area": 200,
+"description": "A bustling port city with beaches and seafood.",
+"attractions": [
+{ "id": "c1", "name": "Sunset Beach", "desc": "Long sandy beaches." },
+{ "id": "c2", "name": "Harbor Market", "desc": "Seafood and local crafts." }
+]
+},
+{
+"id": 4,
+"name": "Greenfield",
+"slug": "greenfield",
+"region": "West",
+"population": 45000,
+"area": 60,
+"description": "Small agricultural town famous for markets.",
+"attractions": [
+{ "id": "d1", "name": "Farmers' Lane", "desc": "Fresh market every weekend." }
+]
+}
+]
